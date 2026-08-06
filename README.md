@@ -77,30 +77,6 @@ The project includes:
 
 ---
 
-## 📸 Project Screenshots
-
-### Dataset Preview
-
-![Dataset](Dataset_Preview.png)
-
-### Regression Model Summary
-
-![Regression](Regression_Model.png)
-
-### Binary Classification Model
-
-![Binary](Binary_Classification.png)
-
-### Multi-class Classification Model
-
-![Multiclass](Multiclass_Classification.png)
-
-### Prediction Results
-
-![Prediction](Prediction_Output.png)
-
----
-
 ## ▶️ How to Run
 
 1. Clone the repository
